@@ -1,0 +1,6 @@
+{
+  "name": "Shree Ganesh All in One",
+  "description": "Modern Hindu devotional application featuring Ganesha Aarti, Mantra, Chalisa, Wallpaper, Jap Counter, Festivals, and Settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

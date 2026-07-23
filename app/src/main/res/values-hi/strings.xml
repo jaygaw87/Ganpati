@@ -1,0 +1,267 @@
+<resources>
+    <string name="app_name">श्री गणेश ऑल इन वन</string>
+    <string name="tab_home">मुख्य</string>
+    <string name="tab_wallpaper">वॉलपेपर</string>
+    <string name="tab_mandir">मंदिर</string>
+    <string name="tab_favorites">पसंदीदा</string>
+    <string name="tab_settings">सेटिंग्स</string>
+
+    <string name="settings_dark_mode">आध्यात्मिक डार्क मोड</string>
+    <string name="settings_dark_mode_desc">सक्रिय थीम शैली बदलें</string>
+    <string name="settings_language">भाषा प्राथमिकताएं</string>
+    <string name="settings_font_size">फ़ॉन्ट आकार समायोजक</string>
+    <string name="settings_reset">सभी प्रगति रीसेट करें</string>
+    <string name="settings_reset_desc">इससे सभी स्तर, एक्सपी और इतिहास मिट जाएंगे</string>
+    
+    <string name="temple_change_deity">देवता बदलें</string>
+    <string name="temple_darshan">दैनिक दर्शन प्राप्त करें</string>
+    <string name="temple_darshan_claimed">दर्शन प्राप्त किया</string>
+    <string name="temple_aarti">आरती चलाएं</string>
+    <string name="temple_mantra">मंत्र जाप</string>
+    <string name="temple_bells">घंटी बजाएं</string>
+    <string name="temple_conch">शंख बजाएं</string>
+    <string name="temple_diyas">दिया जलाएं</string>
+    <string name="temple_flowers">फूलों की वर्षा</string>
+    <string name="temple_incense">धूप जलाएं</string>
+
+    <string name="wallpaper_title">वॉलपेपर</string>
+    <string name="wallpaper_set_home">होम स्क्रीन पर सेट करें</string>
+    <string name="wallpaper_set_lock">लॉक स्क्रीन पर सेट करें</string>
+    <string name="wallpaper_set_both">दोनों स्क्रीन पर सेट करें</string>
+    <string name="wallpaper_share">वॉलपेपर साझा करें</string>
+    <string name="wallpaper_favorite">पसंदीदा वॉलपेपर</string>
+    <string name="wallpaper_downloaded">वॉलपेपर सफलतापूर्वक सहेजा गया!</string>
+    <string name="wallpaper_search_hint">वॉलपेपर खोजें...</string>
+    <string name="wallpaper_category_all">सभी</string>
+    <string name="wallpaper_category_ganesha">गणेश</string>
+    <string name="wallpaper_category_shiva">शिव</string>
+    <string name="wallpaper_category_temples">मंदिर</string>
+    <string name="wallpaper_category_spiritual">आध्यात्मिक</string>
+
+    <string name="xp_level">स्तर %1$d</string>
+    <string name="xp_total">%1$d एक्सपी</string>
+    <string name="streak_count">%1$d दिन</string>
+    <string name="daily_devotion">दैनिक भक्ति</string>
+    
+    <string name="alert_reset_title">क्या आप निश्चित हैं?</string>
+    <string name="alert_reset_message">यह आपकी एक्सपी, स्तर, दैनिक निरंतरता और कस्टम मंत्रों को रीसेट कर देगा। यह क्रिया पूर्ववत नहीं की जा सकती।</string>
+    <string name="alert_reset_confirm">हां, रीसेट करें</string>
+    <string name="alert_cancel">रद्द करें</string>
+
+    <string name="daily_darshan_title">दैनिक दर्शन</string>
+    <string name="daily_jap_title">दैनिक जाप</string>
+    <string name="daily_aarti_title">दैनिक आरती</string>
+    <string name="festival_reminder_title">त्योहार अनुस्मारक</string>
+    <string name="sankashti_reminder_title">संकष्टी चतुर्थी</string>
+    <string name="ganesh_chaturthi_title">गणेश चतुर्थी</string>
+    <string name="daily_quote_title">दैनिक विचार</string>
+    <string name="daily_motivation_title">दैनिक प्रेरणा</string>
+
+    <string name="notification_morning_body">भगवान गणेश के आशीर्वाद के साथ अपने दिन की शुरुआत करें।</string>
+    <string name="notification_evening_body">आज की आरती के लिए कुछ क्षण निकालें।</string>
+    <string name="notification_night_body">सोने से पहले आज का जाप पूरा करें।</string>
+
+    <!-- General Screen Headers & Titles -->
+    <string name="title_app_header_sub">श्री गणेश</string>
+    <string name="title_app_header">ऑल इन वन</string>
+    <string name="title_todays_tithi_header">आज की तिथि</string>
+    <string name="title_todays_tithi">शुक्ल पक्ष चतुर्थी</string>
+    <string name="title_virtual_mandir_header">आभासी गणेश मंदिर</string>
+    <string name="title_virtual_mandir">दैनिक दर्शन के लिए कदम रखें</string>
+    <string name="desc_virtual_mandir">पवित्र घंटियां बजाएं, फूलों की माला चढ़ाएं, नारियल तोड़ें, कपूर की आरती करें, और रुद्राक्ष मनके का उपयोग करके मंत्रों का जाप करें!</string>
+    <string name="search_hint">आरती, मंत्र, चालीसा खोजें...</string>
+    <string name="no_search_results">\'%1$s\' के लिए कोई भक्ति सामग्री नहीं मिली</string>
+    <string name="desc_enter_mandir">मंदिर में प्रवेश करें</string>
+    
+    <string name="label_daily_darshan">दैनिक दर्शन</string>
+    <string name="label_daily_jap">दैनिक जाप</string>
+    <string name="label_daily_aarti">दैनिक आरती</string>
+    <string name="label_claimed">प्राप्त किया</string>
+    <string name="label_claim">प्राप्त करें</string>
+    
+    <string name="title_devotional_goals_header">दैनिक आध्यात्मिक लक्ष्य</string>
+    <string name="title_devotional_goals">आज की आध्यात्मिक चेकलिस्ट</string>
+    <string name="desc_devotional_goals">अपनी आध्यात्मिक यात्रा को आगे बढ़ाने के लिए गतिविधियाँ पूरी करें</string>
+
+    <!-- Explore Screen -->
+    <string name="title_explore_header">पवित्र ग्रंथ</string>
+    <string name="title_explore">लाइब्रेरी खोजें</string>
+    <string name="desc_explore">गणेश प्रार्थनाओं, पारंपरिक मंत्रों और कहानियों की एक संपूर्ण लाइब्रेरी ब्राउज़ करें</string>
+
+    <!-- Favorites Screen -->
+    <string name="title_saved_favorites_header">आपके पसंदीदा</string>
+    <string name="title_saved_favorites">मेरा संग्रह</string>
+    <string name="desc_saved_favorites">प्रार्थनाओं, मंत्रों और ऑफ़लाइन रीडिंग का आपका व्यक्तिगत संग्रह</string>
+    <string name="no_favorites_saved">अभी तक कोई पसंदीदा नहीं सहेजा गया</string>
+    <string name="no_favorites_desc">गणेश प्रार्थना, आरती या मंत्र ब्राउज़ करें, और उन्हें ऑफ़लाइन जाप के लिए सहेजने के लिए दिल के आइकन पर टैप करें।</string>
+
+    <!-- Content Screen -->
+    <string name="content_controls_header">भक्ति नियंत्रण</string>
+    <string name="content_controls">मंत्र जाप ध्यान</string>
+    <string name="content_controls_desc">एक ध्यानपूर्ण सुनने के अनुभव का आनंद लेने के लिए ऑटो-स्क्रॉल और ऑटो-स्पीक चालू करें</string>
+    <string name="content_read_translation">अनुवाद पढ़ें</string>
+    <string name="content_toggle_scroll">ऑटो-स्क्रॉल बदलें</string>
+    <string name="content_listen_tts">सुनें (ए.आई. टेक्स्ट-टू-स्पीच)</string>
+    <string name="content_stop_tts">सुनना बंद करें</string>
+    <string name="msg_added_favorites">पसंदीदा में जोड़ा गया</string>
+    <string name="msg_removed_favorites">पसंदीदा से हटाया गया</string>
+
+    <!-- Festival Screen -->
+    <string name="festival_header_sub">भक्ति कैलेंडर</string>
+    <string name="festival_header">दिव्य त्योहार</string>
+    <string name="festival_desc">भगवान गणेश को समर्पित आगामी शुभ तिथियों, उपवासों और उत्सवों को ट्रैक करें</string>
+    <string name="festival_upcoming">आगामी त्योहार</string>
+
+    <!-- Wallpaper Screen -->
+    <string name="wallpaper_header_sub">दिव्य कला गैलरी</string>
+    <string name="wallpaper_header">भक्ति वॉलपेपर</string>
+    <string name="wallpaper_desc">अपने डिवाइस पर उच्च गुणवत्ता वाले आध्यात्मिक पृष्ठभूमि डाउनलोड करें और लागू करें</string>
+    <string name="wallpaper_select_action">कार्रवाई चुनें</string>
+    <string name="wallpaper_set_wallpaper">वॉलपेपर सेट करें</string>
+    <string name="wallpaper_download_wallpaper">वॉलपेपर डाउनलोड करें</string>
+
+    <!-- Settings Screen -->
+    <string name="title_app_config_header">ऐप विन्यास</string>
+    <string name="title_settings_screen">सेटिंग्स</string>
+    <string name="desc_settings_screen">थीम, भाषाओं, दैनिक सूचनाओं को अनुकूलित करें और हमारे बारे में अधिक जानें</string>
+    <string name="title_display_appearance">प्रदर्शन और प्रकटन</string>
+    <string name="title_lyrics_font_scaling">फ़ॉन्ट स्केलिंग</string>
+    <string name="desc_lyrics_font_scaling">वर्तमान पैमाना: x%1$s</string>
+    <string name="title_alarm_devotional_reminders">अलार्म और अनुस्मारक</string>
+    <string name="title_daily_puja_reminder">आज का गणेश मंत्र (06:00 AM)</string>
+    <string name="desc_daily_puja_reminder">दैनिक पावन गणेश मंत्र और उसके अर्थ के साथ सूचना प्राप्त करें</string>
+    <string name="title_support_info">सहायता और जानकारी</string>
+    <string name="title_rate_app">गणेश ऐप को रेट करें</string>
+    <string name="title_share_app">दोस्तों के साथ ऐप साझा करें</string>
+    <string name="title_privacy_policy">गोपनीयता नीति</string>
+    <string name="app_meta_desc">श्री गणेश ऑल इन वन • संस्करण 1.0 (प्रॉड-बिल्ड)\nहिंदू आध्यात्मिक शिक्षा और दैनिक पूजा अनुष्ठानों के लिए समर्पित रूप से बनाया गया।</string>
+    <string name="btn_switch">बदलें</string>
+
+    <!-- Temple Screen -->
+    <string name="msg_darshan_claimed_xp">स्वागत है भक्त! दैनिक दर्शन पूर्ण हुआ। +50 एक्सपी</string>
+    <string name="msg_offering_success">सफलतापूर्वक %1$s पूरा किया! +%2$d एक्सपी 🌸</string>
+    <string name="msg_aarti_complete">भक्ति आरती पूर्ण! श्री गणेशाची कृपा सदैव तुमच्यावर राहो। +100 एक्सपी</string>
+    <string name="temple_select_deity_header">दर्शन के लिए देवता चुनें</string>
+    <string name="temple_choose_deity">भक्ति रूप चुनें</string>
+    <string name="temple_deity_desc">दैनिक दर्शन और प्रार्थना के लिए भगवान गणेश के अपने पसंदीदा रूप का चयन करें</string>
+    <string name="temple_offerings_header">भक्ति अर्पण</string>
+    <string name="temple_sacred_offerings">पवित्र अर्पण</string>
+    <string name="temple_offerings_desc">भगवान गणेश का आशीर्वाद प्राप्त करने के लिए एक आध्यात्मिक अर्पण चुनें</string>
+    <string name="temple_checklist_header">दैनिक आध्यात्मिक चेकलिस्ट</string>
+    <string name="temple_todays_darshan">आज का दर्शन</string>
+    <string name="temple_checklist_desc">आस्था बढ़ाने और स्तर ऊपर करने के लिए दैनिक प्रार्थना करें</string>
+    <string name="temple_darshan_claimed_text">दैनिक दर्शन प्राप्त किया</string>
+    <string name="temple_aarti_completed">आरती पूर्ण</string>
+    <string name="temple_mala_header">डिजिटल जाप माला</string>
+    <string name="temple_mala_title">रुद्राक्ष जाप</string>
+    <string name="temple_mala_desc">मनकों को घुमाने के लिए स्वाइप या टैप करें। हैप्टिक और गिनती प्रतिक्रिया के साथ सचेतनता का अभ्यास करें।</string>
+    <string name="temple_current_mantra">वर्तमान मंत्र</string>
+    <string name="temple_mala_rounds">माला चक्र: %1$d (%2$d / 108)</string>
+    <string name="temple_custom_mantra_header">कस्टम मंत्र निर्माता</string>
+    <string name="temple_add_custom_mantra">व्यक्तिगत मंत्र जोड़ें</string>
+    <string name="temple_custom_mantra_desc">डिजिटल माला के साथ जाप का अभ्यास करने के लिए अपनी पसंद का मंत्र लिखें</string>
+    <string name="temple_mantra_text_label">मंत्र पाठ</string>
+    <string name="temple_mantra_text_placeholder">अपना कस्टम मंत्र दर्ज करें...</string>
+    <string name="temple_save_mantra">मंत्र सहेजें</string>
+    <string name="temple_delete_mantra">मंत्र हटाएं</string>
+    <string name="temple_level_up_header">बधाई हो भक्त!</string>
+    <string name="temple_level_up_title">दिव्य स्तर ऊपर!</string>
+    <string name="temple_level_up_desc">आपकी भक्ति रंग लाई है! आप आध्यात्मिक स्तर %1$d पर पहुंच गए हैं।</string>
+    <string name="temple_close_btn">बंद करें</string>
+    <string name="temple_select_btn">चुनें</string>
+    <string name="temple_welcome">स्वागत है भक्त!</string>
+
+    <!-- Categories -->
+    <string name="category_all">सभी</string>
+    <string name="category_aarti">आरती</string>
+    <string name="category_mantra">मंत्र</string>
+    <string name="category_chalisa">चालीसा</string>
+    <string name="category_katha">कथा</string>
+    <string name="category_stotra">स्तोत्र</string>
+    <string name="category_atharvashirsha">अथर्वशीर्ष</string>
+    <string name="category_108_names">108 नाम</string>
+    <string name="category_ganesh_nityaseva">गणेश नित्यसेवा</string>
+    <string name="category_ganesha">गणेश</string>
+    <string name="category_shiva">शिव</string>
+    <string name="category_saints">संत</string>
+    <string name="category_lakshmi">लक्ष्मी</string>
+    <string name="category_hanuman">हनुमान</string>
+
+    <!-- Dynamic Content Items: Sukhkarta Aarti -->
+    <string name="title_aarti_sukhkarta">सुखकर्ता दुखहर्ता आरती</string>
+    <string name="subtitle_aarti_sukhkarta">समर्थ रामदास द्वारा रचित पारंपरिक गणेश आरती</string>
+    <string name="lyrics_aarti_sukhkarta">सुखकर्ता दुःखहर्ता वार्ता विघ्नाची |\nनुरवी पूर्वी प्रेम कृपा जयाची |\nसर्वांगी सुंदर उटी शेंदुराची |\nकंठी झळके माळ मुक्ताफळांची || १ ||\n\nजय देव जय देव, जय मंगल मूर्ती |\nदर्शनमात्रे मनकामना पूर्ती |\nजय देव जय देव || (ध्रुवपद)\n\nरत्नखचित फरा तूज गौरीकुमारा |\nचंदनाची उटी कुमकुमकेशरा |\nहिरेजडित मुकुट शोभतो बरा |\nरुणझुणती नूपुरे चरणी घागरिया || २ ||\n\nलंबोदर पीतांबर फणिवरवंदना |\nसरळ सोंड वक्रतुंड त्रिनयना |\nदास रामाचा वाट पाहे सदना |\nसंकटी पावावे निर्वाणी रक्षावे सुरवरवंदना || ३ ||</string>
+    <string name="translation_aarti_sukhkarta">भगवान गणेश सुख देने वाले और दुख को हरने वाले हैं। वे सभी बाधाओं को दूर करते हैं और प्रेम और कृपा की वर्षा करते हैं। उनका सुंदर शरीर लाल सिंदूर से सजाया गया है, और उनके गले में मोतियों का हार चमक रहा है। मंगल मूर्ति भगवान की जय हो, जिनके मात्र दर्शन से मन की सभी कामनाएं पूर्ण हो जाती हैं।</string>
+
+    <!-- Dynamic Content Items: Ganesh Mool Mantra -->
+    <string name="title_mantra_mool">गणेश मूल मंत्र</string>
+    <string name="subtitle_mantra_mool">ॐ गं गणपतये नमः</string>
+    <string name="lyrics_mantra_mool">ॐ श्रीं ह्रीं क्लीं ग्लौम गं गणपतये |\nवर वरद सर्वजनमे वशमानय स्वाहा ||\n\nॐ गं गणपतये नमः |\nॐ गं गणपतये नमः |\nॐ गं गणपतये नमः |\nॐ गं गणपतये नमः |\nॐ गं गणपतये नमः |</string>
+    <string name="translation_mantra_mool">गणों के नायक भगवान गणेश को मेरा प्रणाम। वे वरदान देने वाले और ब्रह्मांड के नियंत्रक हैं। मैं उनके चरणों में श्रद्धापूर्वक नमन करता हूं।</string>
+
+    <!-- Dynamic Content Items: Ganesh Chalisa -->
+    <string name="title_chalisa_ganesh">श्री गणेश चालीसा</string>
+    <string name="subtitle_chalisa_ganesh">भक्तिपूर्ण स्तुति के 40 छंद</string>
+    <string name="lyrics_chalisa_ganesh">दोहा:\nजय गणपति सद्गुण सदन, कवि नायक कृपाल |\nविघ्न हरण मंगल करण, चारी चारी प्रतिपाल ||\n\nजय जय गिरिजा सुत सुवन, देव देव महाराज |\nप्रथम पूज्य गणनायक, शोभित सुर समाज ||\n\nचौपाई:\nजय गिरिजा सुत मंगल करण | विघ्न हरण दुख द्रवण हरण ||\nलडत सुवन सुंदर भालचंद्र | करुणा निधाम मंगल सुखसांद्र ||\nआसन ललित मुकुट शिर धारी | कनक कुण्ड श्रुति कुण्डल भारी ||\nभाल विशाल लाल शोभित वर | सुर सेन नायक दुख हर ||</string>
+    <string name="translation_chalisa_ganesh">सभी गुणों के धाम, बुद्धिमान नायक और कृपालु रक्षक श्री गणेश की विजय हो। वे बाधाओं का नाश करते हैं, शुभता का निर्माण करते हैं और पूरी सृष्टि की रक्षा करते हैं।</string>
+
+    <!-- Dynamic Content Items: Sankat Stotra -->
+    <string name="title_stotra_sankat">संकटनाशन गणेश स्तोत्र</string>
+    <string name="subtitle_stotra_sankat">नारद पुराण से</string>
+    <string name="lyrics_stotra_sankat">प्रणम्य शिरसा देवं गौरीपुत्रं विनायकम् |\nभक्तावासं स्मरेन्नित्यं आयुःकामार्थसिद्धये || १ ||\n\nप्रथमं वक्रतुण्डं च एकदन्तं द्वितीयकम् |\nतृतीयं कृष्णपिङ्गाक्षं गजवक्त्रं चतुर्थकम् || २ ||\n\nलम्बोदरं पञ्चमं च षष्ठं विकटमेव च |\nसप्तमं विघ्नराजं च धूम्रवर्णं तथाष्टमम् || ३ ||\n\nनवमं भालचन्द्रं च दशमं तु विनायकम् |\nएकदशं गणपतिं द्वादशं तु गजाननम् || ४ ||</string>
+    <string name="translation_stotra_sankat">भक्त को दीर्घायु, समृद्धि और सभी मनोकामनाओं की पूर्ति के लिए प्रतिदिन सिर झुकाकर गौरी पुत्र भगवान विनायक का स्मरण करना चाहिए। ये बारह नाम हैं: वक्रतुंड, एकदंत, कृष्णपिंगाक्ष, गजवक्त्र, लम्बोदर, विकट, विघ्नराज, धूम्रवर्ण, भालचंद्र, विनायक, गणपति और गजानन।</string>
+
+    <!-- Dynamic Content Items: Contest Katha -->
+    <string name="title_katha_wisdom">पवित्र बुद्धिमत्ता की प्रतियोगिता</string>
+    <string name="subtitle_katha_wisdom">ब्रह्मांड की परिक्रमा करने वाले गणेश और कार्तिकेय की कहानी</string>
+    <string name="lyrics_katha_wisdom">एक बार, भगवान शिव और देवी पार्वती ने अपने दो बेटों, गणेश और कार्तिकेय के लिए एक प्रतियोगिता रखी। चुनौती पूरे ब्रह्मांड का तीन बार चक्कर लगाने की थी, और जो पहले लौटेगा उसे ज्ञान का दिव्य फल मिलेगा।\n\nकार्तिकेय तुरंत अपने तेज वाहन मयूर पर सवार होकर ब्रह्मांड की ओर निकल पड़े।\n\nगणेश जी का वाहन छोटा मूषक था, वे जानते थे कि वे कार्तिकेय की गति का मुकाबला नहीं कर सकते। उन्होंने ध्यान लगाया और फिर गहरी श्रद्धा के साथ माता-पिता को एक साथ बैठने को कहा।\n\nगणेश जी ने अपने माता-पिता के चारों ओर तीन बार अत्यंत भक्ति के साथ परिक्रमा की।\n\nजब उनसे पूछा गया कि उन्होंने ब्रह्मांड की यात्रा क्यों नहीं की, तो गणेश ने उत्तर दिया: \'मेरे माता-पिता ही मेरे ब्रह्मांड हैं। उनकी परिक्रमा करना पूरे ब्रह्मांड की परिक्रमा करने के समान है।\'\n\nशिव और पार्वती उनकी बुद्धिमत्ता और भक्ति से गहराई से प्रभावित हुए और उन्होंने गणेश को विजेता घोषित किया।</string>
+    <string name="translation_katha_wisdom">यह कहानी सिखाती है कि सच्चा ज्ञान यह समझना है कि अपने माता-पिता के प्रति प्रेम और सम्मान किसी भी बाहरी शक्ति या गति से कहीं बढ़कर है।</string>
+
+    <!-- Dynamic Content Items: Atharvashirsha -->
+    <string name="title_atharvashirsha_ganesh">गणपति अथर्वशीर्ष</string>
+    <string name="subtitle_atharvashirsha_ganesh">गणेश जी की उपनिषदिक प्रार्थना</string>
+    <string name="lyrics_atharvashirsha_ganesh">ॐ नमस्ते गणपतये |\nत्वमेव प्रत्यक्षं तत्त्वमसि |\nत्वमेव केवलं कर्तासि |\nत्वमेव केवलं धर्तासि |\nत्वमेव केवलं हर्तासि |\nत्वमेव सर्वं खल्विदं ब्रह्मासि |\nत्वं साक्षादात्मासि नित्यम् || १ ||\n\nऋतं वच्मि | सत्यं वच्मि || २ ||\n\nअव त्वं माम् | अव वक्तारम् | अव श्रोतारम् |\nअव दातारम् | अव धातारम् |\nअवानूचानमव शिष्यम् |\nअव पश्चात्तात् | अव पुरस्तात् |\nअवोत्तरात्तात् | अव दक्षिणात्तात् |\nअवचोर्ध्वात्तात् | अवाधरात्तात् |\nसर्वतो मां पाहि पाहि समन्तात् || ३ ||</string>
+    <string name="translation_atharvashirsha_ganesh">गणपति को नमस्कार। आप ही प्रत्यक्ष सत्य हैं। आप ही एकमात्र निर्माता, पालनकर्ता और संहारक हैं। आप ही सर्वव्यापी ब्रह्म हैं, शाश्वत आत्मा हैं। मैं दिव्य व्यवस्था बोलता हूं, सत्य बोलता हूं। सभी दिशाओं से मेरी, वक्ता की, श्रोता की, दाता की और शिष्य की रक्षा करें।</string>
+
+    <!-- Dynamic Content Items: 108 Names -->
+    <string name="title_names_108">श्री गणेश अष्टोत्तर शतनामावली</string>
+    <string name="subtitle_names_108">गणेश जी के 108 पवित्र नाम</string>
+    <string name="lyrics_names_108">1. ॐ विनायकाय नमः (बाधाओं को दूर करने वाले)\n2. ॐ विघ्नराजाय नमः (बाधाओं के स्वामी)\n3. ॐ गौरीपुत्राय नमः (गौरी के प्रिय पुत्र)\n4. ॐ गणेशाय नमः (गणों के शासक)\n5. ॐ भालचन्द्राय नमः (मस्तक पर अर्धचंद्र धारण करने वाले)\n6. ॐ एकदन्ताय नमः (एक दंत वाले भगवान)\n7. ॐ लम्बोदराय नमः (विशाल पेट वाले भगवान)\n8. ॐ वक्रतुण्डाय नमः (घुमावदार सूंड वाले)\n9. ॐ गजाननाय नमः (गज मुख वाले)\n10. ॐ शूर्पकर्णाय नमः (सूप जैसे कान वाले)\n11. ॐ हेरम्बाय नमः (कमजोरों के रक्षक)\n12. ॐ चतुर्भुजाय नमः (चार भुजाओं वाले भगवान)\n13. ॐ विघ्नहर्त्रे नमः (बाधाओं के विनाशक)\n14. ॐ मंगलमूर्तये नमः (मंगलकारी रूप)\n...और गणेश के कुल 108 नाम।</string>
+    <string name="translation_names_108">ये 108 नाम भगवान गणेश के अनंत शुभ गुणों का प्रतिनिधित्व करते हैं। इन नामों का जाप करने से शांति, समृद्धि, ज्ञान प्राप्त होता है और सभी नकारात्मक ऊर्जाएं समाप्त हो जाती हैं।</string>
+
+    <!-- Dynamic Content Items: Daily Nityaseva -->
+    <string name="title_nityaseva_daily">दैनिक भक्ति दिनचर्या</string>
+    <string name="subtitle_nityaseva_daily">दैनिक शांति के लिए नित्य पूजा विधि</string>
+    <string name="lyrics_nityaseva_daily">सुबह की पूजा हमारे शरीर के भीतर दिव्य ऊर्जाओं के जागरण का प्रतिनिधित्व करती है:\n\n1. स्नान और स्वच्छ वस्त्र धारण करना।\n2. आचमन: आंतरिक शुद्धि के लिए जल ग्रहण करना।\n3. गणेश ध्यान: भक्ति के साथ गणेश के स्वरूप की कल्पना करना।\n4. अक्षत (पवित्र चावल), फूल (विशेष रूप से लाल गुड़हल), और दूर्वा घास (21 पत्तियां) अर्पित करना।\n5. प्रसाद (मोदक या लड्डू) अर्पित करना।\n6. धूप और घी का दीपक जलाना।\n7. गणेश गायत्री मंत्र का जाप:\n\'ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि तन्नो दन्ती प्रचोदयात्।\'\n8. आरती करना।\n9. किसी भी प्रक्रियात्मक गलती के लिए क्षमा याचना (क्षमा प्रार्थना) करना।</string>
+    <string name="translation_nityaseva_daily">यह दैनिक अनुशासन भगवान गणेश की दिव्य ऊर्जा के साथ शांति, ध्यान और सीधा आध्यात्मिक संबंध स्थापित करता है।</string>
+
+    <!-- Wallpapers -->
+    <string name="wp_name_wp_classic_saffron">केसरिया आभा</string>
+    <string name="wp_desc_wp_classic_saffron">केसरिया और नारंगी रंग का सूक्ष्म मंडल, भक्तिपूर्ण सुरुचिपूर्ण पृष्ठभूमि</string>
+    <string name="wp_name_wp_golden_murti">स्वर्ण गणेश</string>
+    <string name="wp_desc_wp_golden_murti">परिवेशी गहरे केसरिया किरणों के साथ सोने की अति सुंदर मूर्ति</string>
+    <string name="wp_name_wp_shiva_meditation">शिव हिमालय</string>
+    <string name="wp_desc_wp_shiva_meditation">चमकते अर्धचंद्र के साथ कैलाश पर्वत पर ध्यानमग्न शांत भगवान शिव</string>
+    <string name="wp_name_wp_sai_blessings">साईं शिरडी भक्ति</string>
+    <string name="wp_desc_wp_sai_blessings">शिरडी के साईं बाबा का सौम्य मुस्कुराता हुआ चेहरा, विश्वास और धैर्य प्रदान करता है</string>
+    <string name="wp_name_wp_swami_maharaj">स्वामी समर्थ</string>
+    <string name="wp_desc_wp_swami_maharaj">अक्कलकोट स्वामी समर्थ महाराज की शांतिपूर्ण आशीर्वाद मुद्रा</string>
+    <string name="wp_name_wp_lakshmi_lotus">महालक्ष्मी आशीर्वाद</string>
+    <string name="wp_desc_wp_lakshmi_lotus">अपने गुलाबी कमल के आसन से धन और स्वर्ण की वर्षा करतीं देवी लक्ष्मी</string>
+    <string name="wp_name_wp_hanuman_strength">भगवान हनुमान</string>
+    <string name="wp_desc_wp_hanuman_strength">नारंगी और सुनहरी हाइलाइट्स के साथ गहरी भक्ति में ध्यानमग्न भगवान हनुमान</string>
+
+    <!-- Festivals -->
+    <string name="fest_title_fest_chaturthi">गणेश चतुर्थी</string>
+    <string name="fest_date_fest_chaturthi">11 सितंबर, 2026</string>
+    <string name="fest_desc_fest_chaturthi">भगवान गणेश की भव्य जयंती। भक्त अपने घरों और सार्वजनिक पंडालों में सुंदर गणेश मिट्टी की मूर्तियाँ स्थापित करते हैं और मोदक के प्रसाद के साथ पूजा करते हैं।</string>
+    <string name="fest_title_fest_visarjan">अनंत चतुर्दशी (विसर्जन)</string>
+    <string name="fest_date_fest_visarjan">21 सितंबर, 2026</string>
+    <string name="fest_desc_fest_visarjan">गणेश जी की विदाई का दिन। मिट्टी की मूर्तियों को खुशी-खुशी संगीत के साथ विसर्जन के लिए ले जाया जाता है, जो अगले वर्ष जल्दी आने की प्रार्थना के साथ कैलाश लौटने का प्रतीक है।</string>
+    <string name="fest_title_fest_sankashti">संकष्टी चतुर्थी (मासिक)</string>
+    <string name="fest_date_fest_sankashti">हर महीने के कृष्ण पक्ष की चौथी तिथि</string>
+    <string name="fest_desc_fest_sankashti">गणेश जी को समर्पित एक मासिक व्रत। सभी बाधाओं को दूर करने के लिए भक्त चंद्रोदय तक उपवास रखते हैं और चंद्र दर्शन के बाद व्रत खोलते हैं।</string>
+    <string name="fest_title_fest_vinayaka">विनायकी चतुर्थी (मासिक)</string>
+    <string name="fest_date_fest_vinayaka">हर महीने के शुक्ल पक्ष की चौथी तिथि</string>
+    <string name="fest_desc_fest_vinayaka">गणेश पूजा का मासिक शुभ दिन। भक्त दिन में उपवास रखते हैं और दोपहर की विशेष गणेश पूजा करने के बाद उपवास खोलते हैं।</string>
+</resources>

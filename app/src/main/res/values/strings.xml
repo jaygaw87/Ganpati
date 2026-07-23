@@ -1,0 +1,267 @@
+<resources>
+    <string name="app_name">Shree Ganesh All in One</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_wallpaper">Wallpapers</string>
+    <string name="tab_mandir">Mandir</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="settings_dark_mode">Spiritual Dark Mode</string>
+    <string name="settings_dark_mode_desc">Switch active theme styling</string>
+    <string name="settings_language">Language Preferences</string>
+    <string name="settings_font_size">Font Size Adjuster</string>
+    <string name="settings_reset">Reset All Progress</string>
+    <string name="settings_reset_desc">This will erase all levels, XP, and history</string>
+    
+    <string name="temple_change_deity">Change Deity</string>
+    <string name="temple_darshan">Claim Daily Darshan</string>
+    <string name="temple_darshan_claimed">Darshan Claimed</string>
+    <string name="temple_aarti">Play Aarti</string>
+    <string name="temple_mantra">Mantra Chant</string>
+    <string name="temple_bells">Ring Bells</string>
+    <string name="temple_conch">Blow Conch</string>
+    <string name="temple_diyas">Light Diya</string>
+    <string name="temple_flowers">Shower Flowers</string>
+    <string name="temple_incense">Burn Incense</string>
+
+    <string name="wallpaper_title">Wallpapers</string>
+    <string name="wallpaper_set_home">Set as Home Screen</string>
+    <string name="wallpaper_set_lock">Set as Lock Screen</string>
+    <string name="wallpaper_set_both">Set as Both Screens</string>
+    <string name="wallpaper_share">Share Wallpaper</string>
+    <string name="wallpaper_favorite">Favorite Wallpaper</string>
+    <string name="wallpaper_downloaded">Wallpaper Saved successfully!</string>
+    <string name="wallpaper_search_hint">Search wallpapers...</string>
+    <string name="wallpaper_category_all">All</string>
+    <string name="wallpaper_category_ganesha">Ganesha</string>
+    <string name="wallpaper_category_shiva">Shiva</string>
+    <string name="wallpaper_category_temples">Temples</string>
+    <string name="wallpaper_category_spiritual">Spiritual</string>
+
+    <string name="xp_level">Level %1$d</string>
+    <string name="xp_total">%1$d XP</string>
+    <string name="streak_count">%1$d Days</string>
+    <string name="daily_devotion">Daily Devotion</string>
+    
+    <string name="alert_reset_title">Are you sure?</string>
+    <string name="alert_reset_message">This will reset your XP, level, daily streak, and custom mantras. This action cannot be undone.</string>
+    <string name="alert_reset_confirm">Yes, Reset</string>
+    <string name="alert_cancel">Cancel</string>
+
+    <string name="daily_darshan_title">Daily Darshan</string>
+    <string name="daily_jap_title">Daily Jap</string>
+    <string name="daily_aarti_title">Daily Aarti</string>
+    <string name="festival_reminder_title">Festival Reminder</string>
+    <string name="sankashti_reminder_title">Sankashti Chaturthi</string>
+    <string name="ganesh_chaturthi_title">Ganesh Chaturthi</string>
+    <string name="daily_quote_title">Daily Quote</string>
+    <string name="daily_motivation_title">Daily Motivation</string>
+
+    <string name="notification_morning_body">Start your day with Lord Ganesha\'s blessings.</string>
+    <string name="notification_evening_body">Take a few moments for today\'s Aarti.</string>
+    <string name="notification_night_body">Complete today\'s Jap before sleeping.</string>
+
+    <!-- General Screen Headers & Titles -->
+    <string name="title_app_header_sub">SHREE GANESH</string>
+    <string name="title_app_header">All in One</string>
+    <string name="title_todays_tithi_header">TODAY\'S TITHI</string>
+    <string name="title_todays_tithi">Shukla Paksha Chaturthi</string>
+    <string name="title_virtual_mandir_header">VIRTUAL GANESH MANDIR</string>
+    <string name="title_virtual_mandir">Step Inside for Daily Darshan</string>
+    <string name="desc_virtual_mandir">Ring sacred bells, offer flower garlands, break coconuts, perform circular Camphor Aarti, and chant mantras using our haptic 3D Rudraksha bead!</string>
+    <string name="search_hint">Search Aarti, Mantras, Chalisa...</string>
+    <string name="no_search_results">No devotional content found for \'%1$s\'</string>
+    <string name="desc_enter_mandir">Enter Mandir</string>
+    
+    <string name="label_daily_darshan">Daily Darshan</string>
+    <string name="label_daily_jap">Daily Jap</string>
+    <string name="label_daily_aarti">Daily Aarti</string>
+    <string name="label_claimed">Claimed</string>
+    <string name="label_claim">Claim</string>
+    
+    <string name="title_devotional_goals_header">DAILY DEVOTIONAL GOALS</string>
+    <string name="title_devotional_goals">Today\'s Spiritual Checklist</string>
+    <string name="desc_devotional_goals">Complete activities to level up your spiritual journey</string>
+
+    <!-- Explore Screen -->
+    <string name="title_explore_header">SACRED SCRIPTURES</string>
+    <string name="title_explore">Explore Library</string>
+    <string name="desc_explore">Browse a complete library of Ganesha prayers, traditional chants, and stories</string>
+
+    <!-- Favorites Screen -->
+    <string name="title_saved_favorites_header">YOUR SAVED FAVORITES</string>
+    <string name="title_saved_favorites">My Collection</string>
+    <string name="desc_saved_favorites">Your personalized collection of prayers, mantras, and offline readings</string>
+    <string name="no_favorites_saved">No favorites saved yet</string>
+    <string name="no_favorites_desc">Browse Ganesha prayers, aartis, or mantras, and tap the heart icon to save them for offline chanting.</string>
+
+    <!-- Content Screen -->
+    <string name="content_controls_header">DEVOTIONAL CONTROLS</string>
+    <string name="content_controls">Mantra Chanting Meditations</string>
+    <string name="content_controls_desc">Toggle auto-scroll and auto-speak to enjoy a meditative listening experience</string>
+    <string name="content_read_translation">Read Translation</string>
+    <string name="content_toggle_scroll">Toggle Lyrics Auto-Scroll</string>
+    <string name="content_listen_tts">Listen (A.I. Text-to-Speech)</string>
+    <string name="content_stop_tts">Stop Listening</string>
+    <string name="msg_added_favorites">Added to Favorites</string>
+    <string name="msg_removed_favorites">Removed from Favorites</string>
+
+    <!-- Festival Screen -->
+    <string name="festival_header_sub">DEVOTIONAL CALENDAR</string>
+    <string name="festival_header">Divine Festivals</string>
+    <string name="festival_desc">Track upcoming auspicious tithis, fasts, and celebrations devoted to Lord Ganesha</string>
+    <string name="festival_upcoming">Upcoming Festivals</string>
+
+    <!-- Wallpaper Screen -->
+    <string name="wallpaper_header_sub">DIVINE ART GALLERY</string>
+    <string name="wallpaper_header">Devotional Wallpapers</string>
+    <string name="wallpaper_desc">Download and apply high-quality spiritual backgrounds to your device</string>
+    <string name="wallpaper_select_action">Select Action</string>
+    <string name="wallpaper_set_wallpaper">Set Wallpaper</string>
+    <string name="wallpaper_download_wallpaper">Download Wallpaper</string>
+
+    <!-- Settings Screen -->
+    <string name="title_app_config_header">APP CONFIGURATIONS</string>
+    <string name="title_settings_screen">Settings</string>
+    <string name="desc_settings_screen">Customize themes, languages, daily notifications, and learn more about us</string>
+    <string name="title_display_appearance">DISPLAY &amp; APPEARANCE</string>
+    <string name="title_lyrics_font_scaling">Lyrics Font Scaling</string>
+    <string name="desc_lyrics_font_scaling">Current scale: x%1$s</string>
+    <string name="title_alarm_devotional_reminders">ALARM &amp; DEVOTIONAL REMINDERS</string>
+    <string name="title_daily_puja_reminder">Mantra of the Day (06:00 AM)</string>
+    <string name="desc_daily_puja_reminder">Get a daily notification with a sacred Ganesha mantra and meaning</string>
+    <string name="title_support_info">SUPPORT &amp; INFORMATION</string>
+    <string name="title_rate_app">Rate Ganesha App</string>
+    <string name="title_share_app">Share App with Friends</string>
+    <string name="title_privacy_policy">Privacy Policy</string>
+    <string name="app_meta_desc">Shree Ganesh All In One • Version 1.0 (Prod-Build)\nDevotedly created for Hindu spiritual learning and daily Puja rituals.</string>
+    <string name="btn_switch">Switch</string>
+
+    <!-- Temple Screen -->
+    <string name="msg_darshan_claimed_xp">Welcome Devotee! Daily Darshan completed. +50 XP</string>
+    <string name="msg_offering_success">Successfully completed %1$s! +%2$d XP 🌸</string>
+    <string name="msg_aarti_complete">Devotional Aarti Complete! श्री गणेशाची कृपा सदैव तुमच्यावर राहो. +100 XP</string>
+    <string name="temple_select_deity_header">SELECT DEITY FOR DARSHAN</string>
+    <string name="temple_choose_deity">Choose Devotional Form</string>
+    <string name="temple_deity_desc">Select your preferred form of Lord Ganesha for daily Darshan and prayers</string>
+    <string name="temple_offerings_header">OFFERING DEVOTIONS</string>
+    <string name="temple_sacred_offerings">Sacred Offerings</string>
+    <string name="temple_offerings_desc">Choose a spiritual offering to invoke the divine blessings of Ganesha</string>
+    <string name="temple_checklist_header">DAILY SPIRITUAL CHECKLIST</string>
+    <string name="temple_todays_darshan">Today\'s Darshan</string>
+    <string name="temple_checklist_desc">Perform daily prayers to nurture faith and level up</string>
+    <string name="temple_darshan_claimed_text">Daily Darshan Claimed</string>
+    <string name="temple_aarti_completed">Aarti Completed</string>
+    <string name="temple_mala_header">DIGITAL JAAP MALA</string>
+    <string name="temple_mala_title">Rudraksha Chant</string>
+    <string name="temple_mala_desc">Swipe or tap to rotate beads. Practice mindfulness with haptic and count feedback.</string>
+    <string name="temple_current_mantra">Current Mantra</string>
+    <string name="temple_mala_rounds">Mala Rounds: %1$d (%2$d / 108)</string>
+    <string name="temple_custom_mantra_header">CUSTOM MANTRA CREATOR</string>
+    <string name="temple_add_custom_mantra">Add Personal Mantra</string>
+    <string name="temple_custom_mantra_desc">Type your custom prayer or chant to practice Jap with your digital Mala</string>
+    <string name="temple_mantra_text_label">Mantra Text</string>
+    <string name="temple_mantra_text_placeholder">Enter your custom mantra...</string>
+    <string name="temple_save_mantra">Save Mantra</string>
+    <string name="temple_delete_mantra">Delete Mantra</string>
+    <string name="temple_level_up_header">CONGRATULATIONS DEVOTEE!</string>
+    <string name="temple_level_up_title">Divine Level Up!</string>
+    <string name="temple_level_up_desc">Your devotion has blossomed! You have ascended to Spiritual Level %1$d.</string>
+    <string name="temple_close_btn">Close</string>
+    <string name="temple_select_btn">Select</string>
+    <string name="temple_welcome">Welcome Devotee!</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_aarti">Aarti</string>
+    <string name="category_mantra">Mantra</string>
+    <string name="category_chalisa">Chalisa</string>
+    <string name="category_katha">Katha</string>
+    <string name="category_stotra">Stotra</string>
+    <string name="category_atharvashirsha">Atharvashirsha</string>
+    <string name="category_108_names">108 Names</string>
+    <string name="category_ganesh_nityaseva">Ganesh Nityaseva</string>
+    <string name="category_ganesha">Ganesha</string>
+    <string name="category_shiva">Shiva</string>
+    <string name="category_saints">Saints</string>
+    <string name="category_lakshmi">Lakshmi</string>
+    <string name="category_hanuman">Hanuman</string>
+
+    <!-- Dynamic Content Items: Sukhkarta Aarti -->
+    <string name="title_aarti_sukhkarta">Sukhkarta Dukhharta Aarti</string>
+    <string name="subtitle_aarti_sukhkarta">Traditional Ganesha Aarti composed by Samarth Ramdas</string>
+    <string name="lyrics_aarti_sukhkarta">Sukhakarta Dukhaharta Varta Vighnachi |\nNuravi Puravi Prema Krupala Jayachi |\nSarvangi Sundar Uti Shendurachi |\nKanthi Jhalke Mal Mukataphalaanchi || 1 ||\n\nJai Dev Jai Dev, Jai Mangal Murti |\nDarshanmatre Manakamana Purti |\nJai Dev Jai Dev || (Refrain)\n\nRatnakhachit Phara Tujh Gauri Kumara |\nChandanaachi Uti Kumkumkeshara |\nHirejadit Mugut Shobhato Bara |\nRunjhunati Nupure Charani Ghagariya || 2 ||\n\nMambodar Pitambar Phanivarvandana |\nSaral Sond Vakratunda Trinayana |\nDas Ramacha Vat Pahe Sadana |\nSankati Pavave Nirvani Rakshave Survarsandana || 3 ||</string>
+    <string name="translation_aarti_sukhkarta">Lord Ganesha is the bestower of happiness and the destroyer of grief. He removes all obstacles and showers love and grace. His beautiful body is adorned with red vermillion, and a pearl necklace shines around his neck. Victory to the Lord, the auspicious form, whose mere sight fulfills all desires of the heart.</string>
+
+    <!-- Dynamic Content Items: Ganesh Mool Mantra -->
+    <string name="title_mantra_mool">Ganesh Mool Mantra</string>
+    <string name="subtitle_mantra_mool">Om Gan Ganapataye Namah</string>
+    <string name="lyrics_mantra_mool">Om Shreem Hreem Kleem Glaum Gam Ganapataye |\nVara Varada Sarvajaname Vashamanaya Svaha ||\n\nOm Gang Ganapataye Namah |\nOm Gang Ganapataye Namah |\nOm Gang Ganapataye Namah |\nOm Gang Ganapataye Namah |\nOm Gang Ganapataye Namah |</string>
+    <string name="translation_mantra_mool">My salutations to Lord Ganesha, the leader of the Ganas (divine forces). He is the giver of boons and controller of the universe. I bow before him in deep reverence.</string>
+
+    <!-- Dynamic Content Items: Ganesh Chalisa -->
+    <string name="title_chalisa_ganesh">Shree Ganesh Chalisa</string>
+    <string name="subtitle_chalisa_ganesh">40 Verses of Devotional Praise</string>
+    <string name="lyrics_chalisa_ganesh">Doha:\nJai Ganapati Sadguna Sadan, Kavi Nayaka Kripala |\nVighna Harana Mangala Karana, Chari Chari Pratipala ||\n\nJai Jai Girija Suta Suvana, Deva Deva Maharaja |\nPrathama Pujya Gananayaka, Shobhita Sura Samaja ||\n\nChaupai:\nJai Girija suta mangala karana | Vighna harana dukha dravana harana ||\nLadata suvana sundara bhalachandra | Karuna nidhama mangala sukhasandra ||\nAsana lalita mukuta shira dhari | Kanaka kunda shruti kundala bhari ||\nBhala vishala laala shobhita vara | Sura sena nayaka dukha hara ||</string>
+    <string name="translation_chalisa_ganesh">Victory to Ganesha, the home of all virtues, the wise leader, and the merciful guardian. He destroys obstacles, creates auspiciousness, and protects all creation.</string>
+
+    <!-- Dynamic Content Items: Sankat Stotra -->
+    <string name="title_stotra_sankat">Sankat Nashanam Ganesha Stotram</string>
+    <string name="subtitle_stotra_sankat">From Narada Purana</string>
+    <string name="lyrics_stotra_sankat">Pranamya Shirasa Devam Gauri Putram Vinayakam |\nBhaktavasam Smarennityam Ayuh Kamartha Siddhaye || 1 ||\n\nPrathamam Vakratundam Cha Ekadantam Dvitiyakam |\nTritiyam Krishnapingaksham Gajavaktram Chaturthakam || 2 ||\n\nLambodaram Panchamam Cha Shastham Vikatameva Cha |\nSaptamam Vighnarajam Cha Dhumravarnam Tathashtamam || 3 ||\n\nNavamam Bhalachandram Cha Dashamam Tu Vinayakam |\nEkadasham Ganapatim Dvadasham Tu Gajananam || 4 ||</string>
+    <string name="translation_stotra_sankat">Bowing with his head, the devotee should daily remember Gauri\'s son Lord Vinayaka to acquire long life, prosperity, and fulfillment of all desires. The twelve names are: Vakratunda, Ekadanta, Krishnapingaksha, Gajavaktra, Lambodara, Vikata, Vighnaraja, Dhumravarna, Bhalachandra, Vinayaka, Ganapati, and Gajanana.</string>
+
+    <!-- Dynamic Content Items: Contest Katha -->
+    <string name="title_katha_wisdom">The Sacred Wisdom Contest</string>
+    <string name="subtitle_katha_wisdom">Story of Ganesha and Kartikeya circling the world</string>
+    <string name="lyrics_katha_wisdom">Once, Lord Shiva and Goddess Parvati held a contest for their two sons, Ganesha and Kartikeya. The challenge was to circle the entire universe three times, and whoever returned first would win a divine, miraculous fruit of knowledge.\n\nKartikeya immediately jumped on his swift vehicle, the peacock, and flew off across the cosmos.\n\nGanesha, whose vehicle was the humble little mouse (Mushika), knew he could not compete with Kartikeya\'s speed. He sat in contemplation. Then, with deep respect, he asked Lord Shiva and Goddess Parvati to sit side by side.\n\nGanesha walked around his parents three times with utmost devotion.\n\nWhen asked why he did not travel the cosmos, Ganesha replied: \'My parents are my universe. Circling them is equivalent to circling the entire universe.\'\n\nShiva and Parvati were deeply touched by his wisdom and devotion, and they declared Ganesha the winner of the contest.</string>
+    <string name="translation_katha_wisdom">This story teaches that true knowledge is understanding that love and respect for one\'s parents exceeds any outward search for power or cosmic speed.</string>
+
+    <!-- Dynamic Content Items: Atharvashirsha -->
+    <string name="title_atharvashirsha_ganesh">Ganapati Atharvashirsha</string>
+    <string name="subtitle_atharvashirsha_ganesh">Upanishadic prayer to Ganesha</string>
+    <string name="lyrics_atharvashirsha_ganesh">Om Namaste Ganapataye |\nTvam-Eva Pratyaksham Tattvam-Asi |\nTvam-Eva Kevalam Karta-Asi |\nTvam-Eva Kevalam Dharta-Asi |\nTvam-Eva Kevalam Harta-Asi |\nTvam-Eva Sarvam Khalvidam Brahma-Asi |\nTvam Sakshat-Atma-Asi Nityam || 1 ||\n\nRtam Vachmi | Satyam Vachmi || 2 ||\n\nAva Tvam Mam | Ava Vaktaram | Ava Shrotaram |\nAva Dataram | Ava Dhataram |\nAvanuchanam-Ava Shishyam |\nAva Pashchat-Tat | Ava Purastat |\nAvo-Uttarat-Tat | Ava Dakshinat-Tat |\nAva-Chordhvat-Tat | Ava-Adharat-Tat |\nSarvato Mam Pahi Pahi Samantat || 3 ||</string>
+    <string name="translation_atharvashirsha_ganesh">Salutations to Ganapati. You are the visible, ultimate truth. You are the sole creator, sustainer, and destroyer of all. You are indeed the all-pervading Brahman, the eternal Self. I speak the divine order, I speak the truth. Protect me, protect the speaker, the listener, the giver, and the disciple from all directions.</string>
+
+    <!-- Dynamic Content Items: 108 Names -->
+    <string name="title_names_108">Shree Ganesh Ashtottara Shatanamavali</string>
+    <string name="subtitle_names_108">The 108 Sacred Names of Ganesha</string>
+    <string name="lyrics_names_108">1. Om Vinayakaya Namah (The Remover of Obstacles)\n2. Om Vighnarajaya Namah (The Lord of Obstacles)\n3. Om Gauripatrayaya Namah (The Beloved Son of Gauri)\n4. Om Ganesharaya Namah (The Ruler of Ganas)\n5. Om Bhalachandraya Namah (Who wears the crescent moon on His forehead)\n6. Om Ekadantaya Namah (The Single-Tusked Lord)\n7. Om Lambodaraya Namah (The Large-Bellied Lord)\n8. Om Vakratundaya Namah (Who has a curved trunk)\n9. Om Gajanandaya Namah (Who has an elephant face)\n10. Om Shurpakarnaya Namah (Whose ears are like fans)\n11. Om Herambaya Namah (The Protector of the Weak)\n12. Om Chaturbhujaya Namah (The Four-Armed Lord)\n13. Om Vighnahartre Namah (The Destroyer of Hurdles)\n14. Om Mangalamurtaye Namah (The Auspicious Form)\n...and 108 names total of Ganesha.</string>
+    <string name="translation_names_108">These 108 names represent the infinite auspicious qualities of Lord Ganesha. Chanting these names brings peace, prosperity, wisdom, and dissolves all negative energies.</string>
+
+    <!-- Dynamic Content Items: Daily Nityaseva -->
+    <string name="title_nityaseva_daily">Daily Devotional Schedule</string>
+    <string name="subtitle_nityaseva_daily">Nitya Puja Vidhi for daily peace</string>
+    <string name="lyrics_nityaseva_daily">Morning puja (Pratah Kala Puja) represents the awakening of divine energies inside our body:\n\n1. Snana (Bath) and wearing fresh clothes.\n2. Achamanam: Sipping water for inner purity.\n3. Ganesh Dhyanam: Visualizing Ganesha\'s form with devotion.\n4. Offering Akshata (consecrated rice), flowers (especially red hibiscus), and Durva grass (21 blades).\n5. Offering Prasad (Modak or Ladoo).\n6. Lighting incense and deepa (saffron-scented ghee lamp).\n7. Chanting the Ganesha Gayatri Mantra:\n\'Om Ekadantaya Viddhmahe, Vakratundaya Dheemahi, Tanno Danti Prachodayat.\'\n8. Performing the Aarti.\n9. Seeking forgiveness (Kshama Prarthana) for any procedural mistakes.</string>
+    <string name="translation_nityaseva_daily">This daily discipline establishes peace, focus, and a direct spiritual connection with the divine energy of Ganesha.</string>
+
+    <!-- Wallpapers -->
+    <string name="wp_name_wp_classic_saffron">Saffron Aura</string>
+    <string name="wp_desc_wp_classic_saffron">Saffron and Orange subtle mandala aura, devotional elegant background</string>
+    <string name="wp_name_wp_golden_murti">Golden Ganesha</string>
+    <string name="wp_desc_wp_golden_murti">Golden exquisite statue layout with ambient deep saffron rays</string>
+    <string name="wp_name_wp_shiva_meditation">Shiva Himalayas</string>
+    <string name="wp_desc_wp_shiva_meditation">Serene Lord Shiva meditating in Mount Kailash with glowing crescent moon</string>
+    <string name="wp_name_wp_sai_blessings">Sai Shirdi Devotion</string>
+    <string name="wp_desc_wp_sai_blessings">Gentle smiling face of Sai Baba of Shirdi, bestowing faith and patience</string>
+    <string name="wp_name_wp_swami_maharaj">Swami Samarth</string>
+    <string name="wp_desc_wp_swami_maharaj">The peaceful blessing posture of Akkalkot Swami Samarth Maharaj</string>
+    <string name="wp_name_wp_lakshmi_lotus">Mahalakshmi Blessing</string>
+    <string name="wp_desc_wp_lakshmi_lotus">Goddess Lakshmi showering gold and wealth from her pink lotus throne</string>
+    <string name="wp_name_wp_hanuman_strength">Lord Hanuman</string>
+    <string name="wp_desc_wp_hanuman_strength">Lord Hanuman meditating in deep devotion, orange and golden highlights</string>
+
+    <!-- Festivals -->
+    <string name="fest_title_fest_chaturthi">Ganesh Chaturthi</string>
+    <string name="fest_date_fest_chaturthi">September 11, 2026</string>
+    <string name="fest_desc_fest_chaturthi">The grand birth anniversary of Lord Ganesha. Homes and public pandals install beautiful Ganesha clay murtis for worship over 1.5, 3, 5, 7, or 11 days with elaborate prayers and Modak offerings.</string>
+    <string name="fest_title_fest_visarjan">Anant Chaturdashi (Visarjan)</string>
+    <string name="fest_date_fest_visarjan">September 21, 2026</string>
+    <string name="fest_desc_fest_visarjan">The farewell day of Ganesha. Clay idols are carried to lakes, rivers, or oceans in joyous musical processions and immersed, symbolizing Ganesha\'s return to Mount Kailash with the prayer: \'Pudhchya varshi lavkar ya\' (Return early next year!).</string>
+    <string name="fest_title_fest_sankashti">Sankashti Chaturthi (Monthly)</string>
+    <string name="fest_date_fest_sankashti">Every month\'s 4th day of dark fortnight</string>
+    <string name="fest_desc_fest_sankashti">A monthly fasting day dedicated to Ganesha. Devotees fast until moonrise to dissolve all obstacles and break the fast after seeing the moon and performing Ganesha puja.</string>
+    <string name="fest_title_fest_vinayaka">Vinayaki Chaturthi (Monthly)</string>
+    <string name="fest_date_fest_vinayaka">Every month\'s 4th day of bright fortnight</string>
+    <string name="fest_desc_fest_vinayaka">A monthly auspicious day for Ganesha worship. Devotees fast in the daytime and break the fast after performing special afternoon Ganesha rituals.</string>
+</resources>
