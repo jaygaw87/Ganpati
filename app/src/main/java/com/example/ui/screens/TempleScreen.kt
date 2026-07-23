@@ -494,14 +494,6 @@ fun TempleScreen(
                         }
                     }
                 }
-
-                // Divine Ganesha Mantra Player persistent at the bottom of the active temple screen
-                GaneshaMantraPlayer(
-                    viewModel = viewModel,
-                    onNavigateToContent = onNavigateToContent,
-                    currentDeity = currentDeity,
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
-                )
             }
         }
 
